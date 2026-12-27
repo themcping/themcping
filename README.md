@@ -152,15 +152,22 @@ const developer = {
 
 ---
 
-## 🏆 GitHub Trophies
+## 🤝 Highlights & Connect
 
 <div align="center">
 
+<a href="https://github.com/TheMcping?tab=repositories">
+  <img src="https://img.shields.io/github/stars/TheMcping?affiliations=OWNER&style=for-the-badge&logo=github&color=0EA5E9&labelColor=0D1420" alt="Total Stars" />
+</a>
+<a href="https://github.com/TheMcping?tab=repositories">
+  <img src="https://img.shields.io/badge/Browse-All_Repositories-10B981?style=for-the-badge&logo=git&logoColor=white" alt="Browse All Repositories" />
+</a>
 <a href="https://github.com/TheMcping">
-  <img src="https://gh-trophy.cdnsoft.net/?username=TheMcping&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub Trophies" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Open to Collaborate" />
 </a>
 
 </div>
+
 
 ---
 
